@@ -1,0 +1,7 @@
+# Linguist — language detection for GitHub
+*.html linguist-language=HTML
+*.css  linguist-language=CSS
+*.js   linguist-language=JavaScript
+
+# Exclude assets from stats (SVG, images)
+assets/img/* linguist-vendored

@@ -690,6 +690,15 @@ body {
     font-weight: bold;
 }
 
+.project-features li code {
+    background-color: var(--bg-tertiary);
+    color: var(--primary-color);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-family: monospace;
+}
+
 .video-modal {
     position: fixed;
     top: 0;
